@@ -1,0 +1,1 @@
+{"name":"Cardápio da Casa","short_name":"Cardápio","description":"Cardápio semanal, receitas e lista de compras da família.","start_url":"./","scope":"./","display":"standalone","background_color":"#f6f0e5","theme_color":"#263c2e","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
